@@ -1,0 +1,4 @@
+test/hot_dog/*
+test/not_hot_dog/*
+train/hot_dog/*
+train/not_hot_dog/*
